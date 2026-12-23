@@ -1,0 +1,601 @@
+return_id,order_id,return_date,return_reason,refund_amount,return_status,refund_method
+R00001,O00693,2024-05-09,Late delivery,75875.59,Refunded,Store Credit
+R00002,O01352,2025-01-18,Size issue,110183.22,Approved,Store Credit
+R00003,O00912,2026-09-29,Size issue,17527.31,Refunded,UPI
+R00004,O01087,2025-10-08,Late delivery,6212.88,Approved,Store Credit
+R00005,O00712,2025-02-12,Size issue,53172.5,Rejected,Store Credit
+R00006,O00271,2024-06-28,Not as described,67755.34,Approved,Original Payment
+R00007,O01174,2025-04-04,Wrong item,35559.04,Pending,UPI
+R00008,O00332,2025-01-01,Not as described,57717.26,Approved,Store Credit
+R00009,O01874,2026-04-18,Wrong item,22759.34,Refunded,Original Payment
+R00010,O00180,2024-12-26,,3144.84,Rejected,Store Credit
+R00011,O00806,2024-12-22,Changed mind,123840.83,Pending,Store Credit
+R00012,O01930,2024-11-27,Damaged,34912.43,Pending,UPI
+R00013,O01836,2025-10-31,Not as described,51305.91,Approved,Store Credit
+R00014,O01022,2024-11-21,Changed mind,13126.93,Approved,UPI
+R00015,O00376,2026-08-04,Wrong item,3719.09,Approved,Original Payment
+R00016,O00374,2025-04-16,Size issue,4441.9,Approved,Original Payment
+R00017,O01483,2024-10-21,Damaged,25357.71,Rejected,Store Credit
+R00018,O00747,2026-08-17,Changed mind,132588.8,Approved,Store Credit
+R00019,O01442,2024-11-03,Changed mind,91942.3,Rejected,UPI
+R00020,O00500,2025-08-05,Late delivery,-250.0,Pending,UPI
+R00021,O01412,2025-01-12,Not as described,16985.61,Rejected,Store Credit
+R00022,O00214,2025-05-15,Wrong item,6739.91,Pending,UPI
+R00023,O01997,2025-03-29,Size issue,46421.48,Approved,Store Credit
+R00024,O00620,2024-07-27,Size issue,46362.59,Approved,UPI
+R00025,O00815,2024-02-22,Changed mind,14130.57,Rejected,UPI
+R00026,O01438,2024-04-10,Changed mind,17710.47,Approved,UPI
+R00027,O01374,2026-10-08,Size issue,36349.25,Approved,Store Credit
+R00028,O01903,2025-06-10,Damaged,104230.54,Rejected,UPI
+R00029,O01658,2025-01-20,Late delivery,124568.23,Refunded,Original Payment
+R00030,O00655,2024-03-18,damaged,3166.36,Refunded,Store Credit
+R00031,O01400,2024-08-22,DAMAGED,14328.43,Refunded,UPI
+R00032,O01332,2024-10-03,Size issue,965.15,Pending,UPI
+R00033,O00728,2026-09-04,Size issue,14234.01,Refunded,UPI
+R00034,O01731,2026-02-14,Size issue,33402.5,Approved,Store Credit
+R00035,O00057,2024-02-10,Not as described,28243.67,Pending,Store Credit
+R00036,O00347,2025-06-17,Changed mind,14357.83,Rejected,Original Payment
+R00037,O01924,2026-01-03,Size issue,104797.27,Pending,Original Payment
+R00038,O01919,2025-09-02,Not as described,11775.13,Refunded,Original Payment
+R00039,O00166,2025-11-22,Late delivery,76765.3,Approved,UPI
+R00039,O01756,2024-07-25,Changed mind,37741.14,Approved,Original Payment
+R00041,O01786,2024-04-23,Late delivery,117232.41,Refunded,Store Credit
+R00042,O01850,2024-02-08,Late delivery,6830.69,Rejected,Store Credit
+R00043,O00783,2025-01-04,Wrong item,41357.0,Pending,Original Payment
+R00044,O00891,2024-10-10,Wrong item,27638.03,Rejected,Store Credit
+R00045,O01925,2025-09-06,Not as described,35574.4,Rejected,Original Payment
+R00046,O01105,2026-07-23,Size issue,93211.12,Refunded,Store Credit
+R00047,O01869,2026-09-16,Changed mind,44443.78,Pending,Original Payment
+R00048,O00538,2025-09-05,Changed mind,58423.21,Refunded,UPI
+R00049,O00459,2025-04-28,Damaged,19766.21,Refunded,Original Payment
+R00050,O00799,2020-01-01,Damaged,48468.53,Pending,Original Payment
+R00051,O01165,2025-01-30,Changed mind,8386.19,Rejected,Original Payment
+R00052,O00567,2024-09-02,Not as described,45757.06,Refunded,UPI
+R00053,O01143,2025-02-04,Changed mind,86592.38,Approved,Store Credit
+R00054,O00893,2025-10-24,Wrong item,44260.75,Approved,Store Credit
+R00055,O00827,2026-10-25,Changed mind,25557.11,Refunded,Store Credit
+R00056,O00497,2025-04-25,Size issue,51378.34,Approved,UPI
+R00057,O01705,2024-05-20,Damaged,13702.66,Rejected,Original Payment
+R00058,O01769,2024-06-21,Changed mind,14424.14,Pending,Store Credit
+R00059,O00652,2025-04-12,Late delivery,32422.48,Rejected,Original Payment
+R00060,O99999,2026-08-12,Not as described,56095.1,Approved,Store Credit
+R00061,O01520,2024-07-29,Late delivery,8793.21,Approved,Store Credit
+R00062,O01870,2024-03-13,Late delivery,59069.02,Refunded,UPI
+R00063,O00060,2024-10-17,Not as described,28348.63,Rejected,UPI
+R00064,O01961,2025-07-07,Not as described,4237.02,Approved,Store Credit
+R00065,O00294,2025-11-14,Size issue,56249.99,Rejected,Store Credit
+R00066,O01616,2025-08-03,Late delivery,128752.84,Refunded,Store Credit
+R00067,O01016,2025-01-19,Late delivery,51264.49,Rejected,Store Credit
+R00068,O01058,2026-04-24,Not as described,41882.08,Refunded,UPI
+R00069,O00982,2024-07-30,Damaged,43912.09,Pending,UPI
+R00070,O01214,2026-08-29,Changed mind,23754.69,unknown,UPI
+R00071,O00117,2024-10-17,Changed mind,143319.3,Refunded,Original Payment
+R00072,O01326,2025-01-16,Not as described,4322.87,Refunded,UPI
+R00073,O00147,2025-01-05,Changed mind,33886.86,Approved,UPI
+R00074,O01280,2026-10-05,Damaged,104908.42,Approved,Original Payment
+R00075,O00921,2025-10-26,Wrong item,22843.18,Pending,Original Payment
+R00076,O00044,2024-11-26,Wrong item,38569.11,Refunded,Original Payment
+R00077,O01423,2025-02-04,Size issue,46784.59,Refunded,Store Credit
+R00078,O01085,2026-03-06,Size issue,155056.67,Pending,Original Payment
+R00079,O00079,2025-09-10,Not as described,102906.27,Rejected,Original Payment
+R00080,O01259,2024-05-31,Wrong item,22911.35,Pending,upi
+R00081,O00813,2025-05-30,Size issue,24745.02,Pending,Original Payment
+R00082,O01354,2024-10-15,Not as described,72977.46,Rejected,UPI
+R00083,O01227,2024-12-11,Late delivery,15833.54,Rejected,Store Credit
+R00084,O00707,2026-10-21,Late delivery,24115.27,Pending,UPI
+R00085,O01445,2026-10-11,Late delivery,42344.88,Refunded,UPI
+R00086,O00828,2026-08-09,Size issue,95958.3,Approved,Original Payment
+R00087,O01593,2026-03-16,Wrong item,21790.78,Rejected,Original Payment
+R00088,O00164,2025-07-11,Wrong item,20562.5,Pending,UPI
+R00089,O01840,2026-06-11,Late delivery,122083.65,Pending,UPI
+R00090,O00183,2025-10-17,Changed mind,58088.52,Pending,Original Payment
+R00091,O01422,2026-10-04,Wrong item,24339.57,Refunded,UPI
+R00092,O00223,2024-04-21,Wrong item,107927.56,Refunded,Store Credit
+R00093,O01403,2024-04-16,Wrong item,38263.45,Refunded,Store Credit
+R00094,O00275,2024-05-13,Size issue,36353.22,Refunded,Original Payment
+R00095,O01334,2025-01-01,Late delivery,56881.45,Approved,Store Credit
+R00096,O00394,2025-02-21,Size issue,60296.88,Approved,Original Payment
+R00097,O01282,2026-04-21,Changed mind,34596.98,Refunded,Original Payment
+R00098,O00212,2025-12-22,Not as described,41662.95,Approved,Store Credit
+R00099,O01979,2024-01-18,Size issue,81843.1,Refunded,Store Credit
+R00100,O01941,2025-01-07,Not as described,25072.25,Refunded,Original Payment
+R00101,O01536,2025-05-24,Not as described,38200.16,Rejected,Original Payment
+R00102,O01634,2025-10-10,Wrong item,49097.38,Pending,UPI
+R00103,O00473,2026-07-10,Not as described,43752.31,Refunded,Original Payment
+R00104,O01878,2024-11-04,Changed mind,13362.46,Refunded,UPI
+R00105,O00178,2024-08-24,Not as described,4275.7,Pending,Original Payment
+R00106,O01718,2026-08-11,Size issue,173773.87,Approved,Original Payment
+R00107,O01068,2026-02-26,Damaged,2725.2,Rejected,UPI
+R00108,O00695,2026-01-03,Size issue,163955.91,Refunded,UPI
+R00109,O01156,2026-02-27,Size issue,6219.44,Rejected,UPI
+R00110,O01119,2025-08-20,Size issue,15499.93,Rejected,Store Credit
+R00111,O01952,2026-10-10,Late delivery,8733.27,Pending,Store Credit
+R00112,O00377,2024-01-31,Wrong item,64913.19,Rejected,UPI
+R00113,O01635,2025-09-22,Wrong item,29573.95,Pending,UPI
+R00114,O00821,2024-05-10,Late delivery,25761.76,Pending,Original Payment
+R00115,O01879,2024-10-29,Late delivery,19077.65,Pending,Original Payment
+R00116,O00453,2024-04-01,Size issue,24131.82,Approved,Store Credit
+R00117,O01628,2025-02-18,Not as described,51835.2,Approved,Store Credit
+R00118,O01446,2024-10-25,Late delivery,41397.0,Rejected,Store Credit
+R00119,O00840,2025-07-01,Not as described,66166.02,Pending,UPI
+R00120,O01126,2025-06-15,Changed mind,6166.76,Approved,Original Payment
+R00121,O01324,2024-09-10,Changed mind,18618.75,Approved,UPI
+R00122,O01739,2025-10-29,Not as described,172644.68,Rejected,UPI
+R00123,O01851,2026-02-18,Late delivery,77871.28,Pending,UPI
+R00124,O01071,2026-07-13,Wrong item,50112.98,Rejected,Original Payment
+R00125,O00056,2025-12-28,Not as described,89878.84,Rejected,Original Payment
+R00126,O00994,2025-11-12,Changed mind,1652.87,Approved,UPI
+R00127,O01901,2026-08-03,Late delivery,89843.25,Approved,Store Credit
+R00128,O00734,2024-06-19,Late delivery,40616.17,Approved,Store Credit
+R00129,O00019,2025-09-11,Wrong item,66863.67,Rejected,UPI
+R00130,O01567,2025-09-01,Wrong item,179200.87,Rejected,Store Credit
+R00131,O00967,2024-04-27,Size issue,52802.89,Approved,Store Credit
+R00132,O00049,2025-12-18,Changed mind,72356.8,Refunded,UPI
+R00133,O00023,2024-04-22,Damaged,44696.61,Refunded,Original Payment
+R00134,O00562,2024-12-12,Not as described,44897.88,Refunded,Store Credit
+R00135,O00802,2024-11-22,Size issue,83622.96,Approved,Original Payment
+R00136,O01057,2025-12-16,Not as described,64817.13,Pending,UPI
+R00137,O01984,2025-01-31,Late delivery,38292.83,Pending,UPI
+R00138,O01929,2025-03-30,Damaged,100879.26,Approved,Original Payment
+R00139,O00556,2024-05-09,Changed mind,34405.65,Rejected,Original Payment
+R00140,O01469,2024-03-17,Late delivery,109342.34,Pending,UPI
+R00141,O01697,2026-11-08,Damaged,39780.53,Approved,Store Credit
+R00142,O00812,2026-05-26,Wrong item,8684.29,Rejected,Store Credit
+R00143,O01336,2024-10-27,Damaged,74937.28,Pending,Store Credit
+R00144,O01137,2024-03-29,Late delivery,26748.92,Refunded,Store Credit
+R00145,O01641,2024-02-06,Not as described,55172.25,Refunded,Store Credit
+R00146,O01670,2026-04-19,Changed mind,87859.83,Pending,UPI
+R00147,O00501,2025-04-13,Damaged,23932.14,Approved,UPI
+R00148,O01443,2024-05-29,Damaged,52076.41,Pending,UPI
+R00149,O00875,2026-10-06,Changed mind,16894.52,Rejected,Original Payment
+R00150,O01796,2024-09-23,Wrong item,23597.67,Pending,UPI
+R00151,O01449,2024-07-27,Late delivery,39127.81,Pending,Original Payment
+R00152,O00378,2024-12-31,Size issue,88296.65,Pending,Store Credit
+R00153,O00469,2026-06-02,Not as described,127544.74,Refunded,Store Credit
+R00154,O00368,2025-03-24,Size issue,74853.89,Rejected,UPI
+R00155,O00515,2025-06-15,Damaged,64101.55,Approved,UPI
+R00156,O00768,2026-01-20,Damaged,31319.99,Pending,Store Credit
+R00157,O00452,2026-09-16,Late delivery,9381.74,Rejected,Original Payment
+R00158,O00249,2024-11-22,Size issue,26787.72,Rejected,Store Credit
+R00159,O00066,2024-11-04,Late delivery,60492.5,Rejected,UPI
+R00160,O01338,2025-02-01,Not as described,9908.42,Pending,UPI
+R00161,O01514,2026-10-27,Not as described,22834.21,Refunded,Store Credit
+R00162,O00095,2025-05-08,Size issue,21212.27,Pending,UPI
+R00163,O00314,2026-06-06,Wrong item,30351.89,Refunded,Original Payment
+R00164,O01357,2025-04-17,Damaged,14697.01,Approved,UPI
+R00165,O00861,2024-12-08,Damaged,13857.26,Refunded,Original Payment
+R00166,O00170,2024-05-04,Not as described,20338.15,Refunded,Original Payment
+R00167,O00814,2025-04-11,Late delivery,76864.49,Pending,UPI
+R00168,O00787,2024-07-06,Damaged,80233.0,Approved,Original Payment
+R00169,O00575,2026-03-25,Wrong item,38816.29,Refunded,UPI
+R00170,O01651,2026-07-29,Size issue,33737.51,Approved,Original Payment
+R00171,O00524,2026-08-30,Late delivery,33574.1,Pending,UPI
+R00172,O00505,2025-11-15,Wrong item,16797.86,Rejected,UPI
+R00173,O00756,2024-06-24,Not as described,50522.6,Refunded,Store Credit
+R00174,O00406,2025-06-16,Damaged,55606.23,Approved,Original Payment
+R00175,O01047,2024-11-21,Changed mind,11979.43,Approved,UPI
+R00176,O00681,2024-07-13,Damaged,79964.37,Approved,Original Payment
+R00177,O00588,2025-11-24,Wrong item,6536.22,Approved,Store Credit
+R00178,O00543,2025-05-13,Not as described,9081.82,Rejected,UPI
+R00179,O00876,2025-12-23,Late delivery,57347.43,Pending,Store Credit
+R00180,O00068,2025-03-17,Damaged,50621.83,Pending,Store Credit
+R00181,O00338,2024-05-04,Damaged,785.7,Refunded,Store Credit
+R00182,O01092,2026-06-27,Damaged,47175.6,Rejected,Original Payment
+R00183,O00303,2024-07-27,Size issue,127126.31,Rejected,Original Payment
+R00184,O00926,2025-05-02,Not as described,22475.66,Pending,UPI
+R00185,O00065,2025-02-03,Damaged,75381.15,Pending,UPI
+R00186,O01101,2024-03-28,Not as described,10383.8,Rejected,Store Credit
+R00187,O01806,2025-11-28,Late delivery,48831.88,Pending,UPI
+R00188,O00938,2025-03-14,Changed mind,3828.24,Approved,Original Payment
+R00189,O00120,2025-03-09,Late delivery,21687.41,Rejected,Store Credit
+R00190,O01108,2024-04-30,Late delivery,78020.95,Rejected,Store Credit
+R00191,O01090,2025-08-02,Size issue,22357.61,Rejected,Store Credit
+R00192,O00988,2024-12-02,Not as described,116042.87,Rejected,UPI
+R00193,O00496,2026-10-24,Damaged,53550.59,Rejected,UPI
+R00194,O00514,2024-08-15,Changed mind,99913.42,Approved,Original Payment
+R00195,O01787,2025-09-28,Late delivery,24710.21,Approved,Store Credit
+R00196,O01484,2024-07-23,Late delivery,17509.81,Rejected,Original Payment
+R00197,O00307,2025-07-28,Changed mind,116914.12,Pending,Original Payment
+R00198,O00228,2026-02-09,Size issue,103341.64,Rejected,Store Credit
+R00199,O00437,2024-11-15,Wrong item,81386.59,Rejected,UPI
+R00200,O01264,2024-10-31,Damaged,125537.9,Refunded,Store Credit
+R00201,O01455,2024-08-29,Not as described,16054.23,Approved,Original Payment
+R00202,O01290,2026-03-17,Wrong item,24651.37,Rejected,Store Credit
+R00203,O00300,2025-07-17,Size issue,86386.03,Approved,Store Credit
+R00204,O00405,2024-04-13,Changed mind,53355.27,Rejected,UPI
+R00205,O00526,2025-09-30,Changed mind,4327.78,Pending,Store Credit
+R00206,O00297,2026-05-01,Size issue,8108.39,Approved,Store Credit
+R00207,O01220,2024-12-30,Damaged,7140.01,Refunded,Store Credit
+R00208,O01522,2024-09-04,Wrong item,48576.45,Pending,UPI
+R00209,O00882,2024-01-31,Not as described,11277.65,Rejected,Store Credit
+R00210,O00790,2025-01-22,Not as described,15843.88,Approved,Original Payment
+R00211,O01026,2026-03-25,Changed mind,92890.34,Approved,UPI
+R00212,O00474,2026-04-20,Wrong item,62940.46,Rejected,UPI
+R00213,O00527,2024-10-12,Not as described,16253.25,Refunded,Store Credit
+R00214,O00220,2024-09-06,Not as described,39915.96,Refunded,UPI
+R00215,O01265,2024-02-12,Size issue,37108.62,Pending,Original Payment
+R00216,O00886,2025-04-05,Wrong item,33876.57,Pending,UPI
+R00217,O01191,2025-12-02,Damaged,51899.01,Rejected,Original Payment
+R00218,O01928,2026-02-23,Not as described,67939.4,Pending,UPI
+R00219,O01271,2024-06-09,Not as described,38855.53,Pending,Store Credit
+R00220,O00274,2024-04-13,Changed mind,124505.29,Approved,UPI
+R00221,O01134,2024-08-16,Changed mind,83392.91,Refunded,Store Credit
+R00222,O01911,2026-06-09,Wrong item,77352.44,Pending,Original Payment
+R00223,O00020,2025-07-06,Size issue,62216.88,Refunded,Store Credit
+R00224,O00937,2025-10-07,Not as described,26981.73,Refunded,Original Payment
+R00225,O01037,2025-03-06,Late delivery,37162.59,Refunded,Store Credit
+R00226,O00990,2026-10-22,Wrong item,47516.28,Rejected,UPI
+R00227,O00246,2024-05-09,Changed mind,6608.25,Rejected,Store Credit
+R00228,O01832,2024-11-01,Late delivery,21994.24,Pending,Original Payment
+R00229,O00890,2026-05-08,Not as described,36485.75,Approved,UPI
+R00230,O00771,2026-09-29,Damaged,71652.04,Refunded,Original Payment
+R00231,O00159,2026-01-17,Late delivery,4182.8,Pending,Original Payment
+R00232,O01076,2024-09-12,Late delivery,118428.79,Refunded,UPI
+R00233,O01638,2025-09-02,Late delivery,33915.43,Approved,Store Credit
+R00234,O00751,2024-03-31,Damaged,78210.9,Pending,Store Credit
+R00235,O00572,2024-05-24,Damaged,119559.63,Refunded,UPI
+R00236,O00203,2025-05-06,Late delivery,2327.08,Refunded,Original Payment
+R00237,O01871,2026-05-19,Changed mind,17076.14,Approved,UPI
+R00238,O01620,2025-08-22,Not as described,51264.57,Pending,Store Credit
+R00239,O01860,2025-10-01,Damaged,54056.6,Rejected,Store Credit
+R00240,O01173,2025-03-19,Late delivery,13283.58,Rejected,UPI
+R00241,O00043,2026-01-16,Damaged,63231.76,Approved,Store Credit
+R00242,O00689,2024-09-04,Not as described,88740.11,Approved,Original Payment
+R00243,O01627,2025-10-01,Changed mind,114425.26,Refunded,Original Payment
+R00244,O00804,2025-07-28,Wrong item,99823.63,Rejected,Original Payment
+R00245,O00110,2026-03-02,Wrong item,22939.21,Approved,Original Payment
+R00246,O00348,2024-04-30,Late delivery,122392.38,Rejected,Original Payment
+R00247,O00628,2024-03-12,Late delivery,39910.2,Refunded,UPI
+R00248,O00443,2026-02-02,Changed mind,38127.71,Refunded,Original Payment
+R00249,O01421,2024-11-22,Wrong item,89559.48,Approved,UPI
+R00250,O00025,2026-09-21,Size issue,85258.47,Refunded,UPI
+R00251,O00316,2026-02-03,Wrong item,68440.44,Rejected,Original Payment
+R00252,O01299,2025-04-28,Size issue,4157.59,Pending,Store Credit
+R00253,O00386,2024-03-11,Late delivery,16663.15,Approved,Original Payment
+R00254,O01959,2024-11-22,Not as described,25489.42,Approved,Store Credit
+R00255,O01170,2026-04-04,Damaged,4960.77,Pending,Store Credit
+R00256,O00094,2026-06-09,Size issue,98394.24,Rejected,Original Payment
+R00257,O00150,2026-04-24,Late delivery,55637.57,Refunded,UPI
+R00258,O01499,2025-11-15,Changed mind,8506.86,Pending,UPI
+R00259,O01768,2024-06-24,Changed mind,41328.51,Pending,Store Credit
+R00260,O01969,2024-05-10,Size issue,18183.6,Approved,UPI
+R00261,O00733,2025-09-19,Not as described,8917.07,Approved,UPI
+R00262,O00917,2024-04-27,Wrong item,83165.32,Approved,Store Credit
+R00263,O01554,2026-03-03,Size issue,30524.36,Rejected,UPI
+R00264,O01024,2024-09-07,Late delivery,4688.91,Approved,Store Credit
+R00265,O00391,2026-03-09,Not as described,18444.51,Approved,Original Payment
+R00266,O01035,2026-09-15,Damaged,52857.63,Refunded,UPI
+R00267,O00429,2026-01-19,Not as described,43892.69,Refunded,Store Credit
+R00268,O00434,2025-07-09,Changed mind,47647.91,Approved,Original Payment
+R00269,O01711,2024-08-14,Size issue,4399.98,Approved,Store Credit
+R00270,O01985,2025-12-27,Damaged,146769.27,Pending,Store Credit
+R00271,O01680,2026-06-04,Damaged,13032.33,Refunded,Store Credit
+R00272,O01824,2024-07-18,Wrong item,68351.04,Refunded,UPI
+R00273,O00900,2026-04-24,Damaged,18283.04,Rejected,Original Payment
+R00274,O00268,2026-03-17,Size issue,21755.71,Approved,Store Credit
+R00275,O00404,2026-07-30,Size issue,52185.04,Pending,Store Credit
+R00276,O00075,2025-09-25,Late delivery,88103.33,Refunded,UPI
+R00277,O01241,2025-11-28,Damaged,40367.12,Rejected,UPI
+R00278,O00510,2026-03-05,Late delivery,36048.04,Rejected,Store Credit
+R00279,O00762,2026-07-17,Damaged,17436.45,Refunded,UPI
+R00280,O01000,2025-06-10,Not as described,28644.58,Pending,UPI
+R00281,O01570,2025-10-20,Not as described,28494.13,Refunded,UPI
+R00282,O01913,2025-09-22,Wrong item,19762.89,Approved,UPI
+R00283,O00666,2025-02-16,Size issue,131387.02,Refunded,UPI
+R00284,O01563,2026-07-08,Changed mind,24925.19,Rejected,Original Payment
+R00285,O01942,2025-09-16,Damaged,44430.46,Pending,Store Credit
+R00286,O00071,2026-09-12,Late delivery,32197.43,Rejected,UPI
+R00287,O01792,2025-04-21,Not as described,94733.37,Approved,Store Credit
+R00288,O00824,2026-10-01,Late delivery,17128.34,Approved,UPI
+R00289,O01667,2025-02-18,Not as described,59139.25,Pending,Original Payment
+R00290,O01171,2026-09-05,Late delivery,72738.51,Rejected,Store Credit
+R00291,O00085,2024-02-03,Not as described,4276.3,Approved,Store Credit
+R00292,O00359,2025-12-06,Late delivery,65464.59,Approved,Original Payment
+R00293,O01008,2025-08-30,Size issue,15775.3,Approved,UPI
+R00294,O00113,2026-06-21,Size issue,6062.35,Approved,UPI
+R00295,O01355,2025-05-31,Wrong item,91403.28,Rejected,Original Payment
+R00296,O00930,2025-06-26,Damaged,90317.37,Refunded,UPI
+R00297,O01505,2024-12-07,Not as described,80544.49,Approved,UPI
+R00298,O01315,2026-08-04,Not as described,77848.28,Rejected,Original Payment
+R00299,O00422,2025-09-28,Not as described,14842.51,Rejected,UPI
+R00300,O00392,2024-02-19,Wrong item,15592.46,Pending,UPI
+R00301,O00247,2024-01-17,Damaged,68937.93,Approved,UPI
+R00302,O00041,2026-05-23,Size issue,78685.95,Approved,UPI
+R00303,O00862,2026-05-06,Changed mind,5145.08,Refunded,Store Credit
+R00304,O01843,2025-06-09,Size issue,112388.2,Pending,Original Payment
+R00305,O01894,2024-07-14,Wrong item,9975.63,Refunded,Original Payment
+R00306,O01036,2025-08-03,Not as described,41370.52,Refunded,Original Payment
+R00307,O00162,2024-09-23,Size issue,87849.7,Refunded,Original Payment
+R00308,O01892,2026-03-13,Damaged,26121.64,Rejected,Store Credit
+R00309,O01184,2025-07-11,Size issue,15271.12,Pending,Store Credit
+R00310,O01153,2026-05-21,Not as described,43355.45,Rejected,UPI
+R00311,O01758,2025-03-27,Size issue,6772.4,Refunded,UPI
+R00312,O01349,2025-01-11,Late delivery,3506.45,Pending,Store Credit
+R00313,O01093,2025-06-12,Late delivery,39184.62,Rejected,UPI
+R00314,O01992,2026-08-05,Size issue,63025.02,Pending,UPI
+R00315,O01519,2024-07-19,Late delivery,7289.82,Refunded,Store Credit
+R00316,O01598,2026-04-08,Late delivery,155177.14,Pending,UPI
+R00317,O00002,2026-09-01,Size issue,36236.83,Refunded,Store Credit
+R00318,O00774,2024-02-17,Wrong item,73267.87,Rejected,Original Payment
+R00319,O01186,2026-04-06,Size issue,54089.76,Rejected,Original Payment
+R00320,O01169,2024-07-06,Damaged,18872.31,Approved,UPI
+R00321,O00648,2025-01-30,Damaged,80466.76,Rejected,Original Payment
+R00322,O01712,2026-06-05,Not as described,81486.1,Rejected,UPI
+R00323,O00803,2026-02-25,Not as described,157581.15,Refunded,UPI
+R00324,O01356,2026-01-12,Late delivery,115686.11,Pending,Original Payment
+R00325,O00901,2025-07-28,Not as described,122277.01,Rejected,Original Payment
+R00326,O01545,2024-12-13,Damaged,12138.13,Approved,Store Credit
+R00327,O00236,2025-08-12,Late delivery,20012.52,Approved,Store Credit
+R00328,O01751,2024-04-05,Wrong item,15255.73,Pending,UPI
+R00329,O01230,2026-01-20,Wrong item,20956.76,Rejected,UPI
+R00330,O01435,2025-08-15,Wrong item,11659.04,Approved,UPI
+R00331,O00487,2026-05-04,Late delivery,72480.93,Rejected,Store Credit
+R00332,O00309,2024-08-24,Damaged,138326.84,Pending,UPI
+R00333,O00549,2025-03-21,Late delivery,19961.76,Refunded,Store Credit
+R00334,O01285,2026-02-08,Late delivery,9721.88,Refunded,Original Payment
+R00335,O00319,2026-05-15,Size issue,42363.99,Pending,Store Credit
+R00336,O00355,2026-09-29,Wrong item,10692.13,Approved,Original Payment
+R00337,O01848,2024-09-28,Changed mind,51296.63,Approved,UPI
+R00338,O00199,2024-03-09,Changed mind,7153.02,Pending,UPI
+R00339,O00232,2026-10-23,Size issue,79114.48,Approved,UPI
+R00340,O01001,2025-03-17,Damaged,4078.11,Approved,Original Payment
+R00341,O01902,2026-10-05,Size issue,14606.79,Rejected,Original Payment
+R00342,O01549,2026-09-26,Damaged,63162.52,Refunded,UPI
+R00343,O00259,2026-01-10,Changed mind,14959.14,Refunded,Store Credit
+R00344,O00630,2024-10-31,Not as described,123301.31,Approved,Store Credit
+R00345,O00564,2024-03-06,Size issue,50486.88,Rejected,Store Credit
+R00346,O00633,2025-04-17,Wrong item,96462.23,Rejected,UPI
+R00347,O00460,2026-11-20,Damaged,26893.84,Approved,UPI
+R00348,O00752,2024-09-12,Wrong item,23307.34,Refunded,Store Credit
+R00349,O00818,2024-06-11,Damaged,43921.64,Approved,Original Payment
+R00350,O01147,2026-01-24,Size issue,107568.53,Pending,Original Payment
+R00351,O01485,2025-08-24,Damaged,30320.01,Rejected,Original Payment
+R00352,O01301,2026-02-21,Late delivery,25265.1,Refunded,Original Payment
+R00353,O01291,2024-10-11,Not as described,20933.45,Rejected,Store Credit
+R00354,O01453,2025-04-25,Wrong item,49947.73,Approved,Store Credit
+R00355,O00669,2025-08-20,Changed mind,28906.64,Rejected,UPI
+R00356,O00325,2025-11-01,Wrong item,63390.69,Approved,UPI
+R00357,O01973,2024-05-22,Damaged,43660.51,Rejected,UPI
+R00358,O01041,2025-04-05,Changed mind,34287.4,Refunded,UPI
+R00359,O00925,2025-04-13,Size issue,22224.31,Refunded,Store Credit
+R00360,O00361,2024-02-03,Late delivery,11045.4,Pending,Store Credit
+R00361,O01457,2024-02-23,Not as described,20879.29,Pending,Store Credit
+R00362,O01659,2024-10-10,Size issue,104796.72,Approved,Store Credit
+R00363,O00950,2024-05-03,Late delivery,9016.69,Pending,UPI
+R00364,O01917,2024-10-10,Damaged,53435.17,Pending,UPI
+R00365,O00494,2024-06-14,Not as described,7879.51,Approved,Store Credit
+R00366,O00454,2024-11-26,Wrong item,14769.19,Approved,Store Credit
+R00367,O00039,2024-09-08,Not as described,78921.63,Rejected,Store Credit
+R00368,O01604,2024-01-30,Size issue,29226.06,Approved,UPI
+R00369,O00084,2026-05-24,Size issue,43562.78,Pending,Original Payment
+R00370,O00600,2024-09-10,Size issue,20262.54,Pending,Original Payment
+R00371,O00402,2025-04-08,Changed mind,33068.11,Approved,Original Payment
+R00372,O00983,2024-09-21,Not as described,18234.08,Approved,Original Payment
+R00373,O01847,2026-02-16,Not as described,3174.66,Approved,UPI
+R00374,O00032,2025-07-07,Wrong item,29618.26,Rejected,Store Credit
+R00375,O01437,2026-01-25,Changed mind,6761.39,Rejected,UPI
+R00376,O01197,2026-10-09,Changed mind,26190.1,Refunded,Store Credit
+R00377,O01203,2025-02-24,Changed mind,141686.03,Rejected,Original Payment
+R00378,O00851,2026-01-13,Not as described,8693.83,Rejected,Store Credit
+R00379,O00467,2024-02-03,Not as described,5313.83,Rejected,Original Payment
+R00380,O01585,2025-10-10,Late delivery,76866.67,Rejected,UPI
+R00381,O01004,2026-10-04,Late delivery,21591.37,Pending,Original Payment
+R00382,O01120,2025-09-18,Not as described,6427.93,Refunded,Original Payment
+R00383,O01944,2026-08-31,Damaged,18730.73,Pending,Original Payment
+R00384,O01124,2024-06-09,Size issue,27802.89,Rejected,Original Payment
+R00385,O00661,2025-11-08,Changed mind,67049.54,Refunded,Original Payment
+R00386,O01372,2026-04-08,Changed mind,26950.03,Pending,Store Credit
+R00387,O01795,2025-08-17,Wrong item,27873.2,Pending,UPI
+R00388,O00290,2024-04-02,Wrong item,149876.07,Refunded,UPI
+R00389,O00700,2026-10-15,Wrong item,63298.63,Approved,Store Credit
+R00390,O01284,2024-03-01,Damaged,31062.34,Approved,Original Payment
+R00391,O00835,2026-08-15,Not as described,46570.64,Rejected,Original Payment
+R00392,O01542,2025-03-11,Late delivery,8336.32,Approved,Original Payment
+R00393,O00463,2026-06-18,Wrong item,16817.95,Approved,Store Credit
+R00394,O01750,2024-09-05,Size issue,26334.34,Pending,Store Credit
+R00395,O00845,2026-07-14,Late delivery,20308.3,Rejected,Original Payment
+R00396,O01217,2026-09-28,Damaged,24017.02,Rejected,UPI
+R00397,O01381,2025-11-12,Size issue,63672.46,Rejected,UPI
+R00398,O01133,2026-06-29,Changed mind,61846.77,Pending,Original Payment
+R00399,O01725,2025-07-11,Late delivery,80430.81,Pending,Store Credit
+R00400,O00848,2025-04-01,Changed mind,37531.61,Rejected,Store Credit
+R00401,O01300,2024-07-22,Wrong item,4405.64,Refunded,UPI
+R00402,O01550,2026-09-11,Late delivery,112499.59,Approved,Store Credit
+R00403,O00154,2026-01-29,Not as described,33691.84,Rejected,Store Credit
+R00404,O01622,2025-09-27,Wrong item,105703.72,Rejected,UPI
+R00405,O01054,2026-07-07,Damaged,58472.36,Approved,UPI
+R00406,O01666,2026-03-08,Size issue,90260.96,Refunded,Store Credit
+R00407,O01365,2024-06-22,Late delivery,30085.77,Refunded,Store Credit
+R00408,O00310,2025-09-18,Late delivery,111470.62,Refunded,Store Credit
+R00409,O00231,2026-08-12,Not as described,1221.35,Pending,Store Credit
+R00410,O00566,2024-11-28,Wrong item,25210.89,Approved,Original Payment
+R00411,O01136,2024-07-28,Wrong item,111103.99,Refunded,UPI
+R00412,O01995,2025-03-10,Size issue,18056.34,Refunded,Store Credit
+R00413,O01767,2025-07-28,Not as described,11148.72,Rejected,Original Payment
+R00414,O01385,2025-08-26,Late delivery,61114.43,Pending,Original Payment
+R00415,O00739,2026-10-21,Wrong item,17682.24,Refunded,Original Payment
+R00416,O01521,2026-06-09,Damaged,13923.03,Approved,Store Credit
+R00417,O00859,2026-03-11,Late delivery,51104.72,Approved,Original Payment
+R00418,O00764,2026-03-14,Wrong item,114939.5,Refunded,Original Payment
+R00419,O01121,2024-04-11,Wrong item,34606.73,Refunded,Store Credit
+R00420,O01080,2025-01-28,Size issue,21110.0,Approved,Original Payment
+R00421,O01392,2026-09-27,Wrong item,187895.84,Refunded,Store Credit
+R00422,O00200,2025-07-21,Not as described,11965.43,Refunded,UPI
+R00423,O01260,2025-02-19,Late delivery,29075.16,Approved,Original Payment
+R00424,O01569,2025-09-11,Wrong item,114905.53,Approved,UPI
+R00425,O00985,2025-10-31,Not as described,43111.85,Rejected,Original Payment
+R00426,O01277,2024-05-27,Damaged,3193.67,Approved,Original Payment
+R00427,O00483,2026-05-02,Damaged,55747.33,Refunded,Store Credit
+R00428,O00352,2025-01-15,Late delivery,32633.79,Rejected,UPI
+R00429,O00554,2026-09-26,Changed mind,10343.05,Rejected,UPI
+R00430,O00045,2025-03-12,Changed mind,8434.18,Pending,UPI
+R00431,O01781,2025-11-04,Size issue,157035.11,Rejected,Store Credit
+R00432,O00873,2024-08-15,Wrong item,94177.42,Rejected,Original Payment
+R00433,O01317,2024-02-15,Damaged,39659.85,Pending,Store Credit
+R00434,O01689,2024-09-18,Late delivery,127661.39,Rejected,Store Credit
+R00435,O01416,2025-07-05,Not as described,16508.56,Rejected,Original Payment
+R00436,O01331,2024-02-06,Late delivery,39414.52,Approved,Store Credit
+R00437,O01808,2024-11-14,Size issue,21629.16,Approved,UPI
+R00438,O00115,2026-08-22,Wrong item,16333.71,Approved,Original Payment
+R00439,O01337,2025-04-04,Late delivery,44634.08,Pending,Store Credit
+R00440,O00895,2026-02-05,Late delivery,11543.25,Pending,Original Payment
+R00441,O01655,2026-03-26,Damaged,10693.16,Approved,Original Payment
+R00442,O01809,2024-05-30,Damaged,39769.98,Pending,Store Credit
+R00443,O01966,2024-09-04,Late delivery,32120.37,Rejected,Original Payment
+R00444,O00414,2026-06-26,Changed mind,20387.16,Rejected,Original Payment
+R00445,O00923,2026-11-24,Damaged,179632.22,Pending,Store Credit
+R00446,O00395,2024-09-09,Changed mind,50831.08,Approved,Original Payment
+R00447,O01648,2026-09-15,Size issue,79663.94,Pending,Original Payment
+R00448,O00411,2024-11-12,Size issue,18896.93,Pending,Original Payment
+R00449,O01594,2026-04-20,Changed mind,25502.31,Rejected,Store Credit
+R00450,O01872,2025-10-10,Not as described,77189.44,Refunded,UPI
+R00451,O01359,2024-07-30,Late delivery,20547.24,Rejected,Store Credit
+R00452,O01802,2026-10-12,Size issue,97880.45,Refunded,Original Payment
+R00453,O00506,2025-05-28,Size issue,80179.17,Rejected,UPI
+R00454,O00698,2025-04-28,Wrong item,67527.04,Approved,Original Payment
+R00455,O01954,2025-12-06,Not as described,82661.53,Rejected,Original Payment
+R00456,O00991,2024-07-13,Damaged,2837.3,Approved,Original Payment
+R00457,O00741,2024-09-09,Late delivery,72545.21,Approved,Store Credit
+R00458,O01724,2025-10-30,Wrong item,138438.0,Refunded,Original Payment
+R00459,O01306,2024-11-01,Not as described,19674.58,Rejected,Original Payment
+R00460,O01039,2025-06-27,Wrong item,36405.36,Rejected,Original Payment
+R00461,O01867,2024-07-08,Not as described,42922.19,Pending,Store Credit
+R00462,O01163,2025-09-26,Changed mind,76681.39,Pending,UPI
+R00463,O00801,2025-04-19,Wrong item,92218.56,Pending,UPI
+R00464,O00335,2025-04-30,Wrong item,31349.52,Refunded,Store Credit
+R00465,O00750,2026-07-19,Changed mind,24876.59,Pending,Store Credit
+R00466,O00001,2026-04-27,Damaged,14051.14,Pending,Store Credit
+R00467,O00182,2024-10-18,Changed mind,6666.44,Approved,Original Payment
+R00468,O00635,2026-06-24,Late delivery,70591.59,Approved,Original Payment
+R00469,O01398,2024-10-17,Not as described,30156.62,Rejected,UPI
+R00470,O00775,2026-04-24,Not as described,14297.91,Pending,Original Payment
+R00471,O01790,2026-01-01,Late delivery,12745.2,Refunded,Store Credit
+R00472,O00163,2025-06-20,Late delivery,11186.61,Rejected,Original Payment
+R00473,O00145,2024-10-31,Damaged,85721.57,Pending,Store Credit
+R00474,O01015,2026-07-15,Late delivery,61291.47,Rejected,Store Credit
+R00475,O01709,2025-07-11,Late delivery,26681.12,Approved,Store Credit
+R00476,O00358,2025-10-14,Wrong item,9508.94,Pending,Original Payment
+R00477,O01559,2025-10-26,Late delivery,28856.59,Refunded,Original Payment
+R00478,O00398,2024-04-18,Size issue,25740.68,Refunded,Original Payment
+R00479,O00611,2026-08-29,Damaged,28374.48,Approved,Original Payment
+R00480,O00971,2026-10-11,Damaged,87665.79,Approved,Store Credit
+R00481,O00396,2024-10-21,Size issue,88363.45,Pending,UPI
+R00482,O01694,2024-10-06,Wrong item,9946.4,Pending,Store Credit
+R00483,O00970,2024-09-04,Changed mind,5643.35,Refunded,Original Payment
+R00484,O00480,2025-02-23,Wrong item,52149.97,Approved,Store Credit
+R00485,O01716,2026-02-07,Damaged,62860.77,Pending,UPI
+R00486,O00865,2024-09-12,Changed mind,116670.6,Refunded,UPI
+R00487,O00173,2025-06-07,Late delivery,12483.93,Pending,Original Payment
+R00488,O01842,2025-02-25,Changed mind,22903.56,Refunded,Store Credit
+R00489,O02000,2026-02-28,Not as described,49929.11,Refunded,Store Credit
+R00490,O01436,2026-11-02,Wrong item,29543.85,Rejected,Store Credit
+R00491,O01856,2026-08-19,Not as described,41364.6,Pending,UPI
+R00492,O01794,2024-08-21,Late delivery,7710.32,Approved,Store Credit
+R00493,O01489,2026-07-14,Wrong item,54006.54,Rejected,Original Payment
+R00494,O01780,2025-11-21,Damaged,73529.32,Refunded,UPI
+R00495,O01100,2024-06-03,Damaged,30919.71,Rejected,Original Payment
+R00496,O00353,2026-09-12,Not as described,136874.33,Pending,UPI
+R00497,O00692,2024-12-28,Size issue,10598.72,Rejected,Store Credit
+R00498,O01811,2024-01-27,Size issue,28167.31,Pending,UPI
+R00499,O00031,2025-02-06,Size issue,119868.53,Refunded,Store Credit
+R00500,O00289,2024-03-24,Not as described,18667.66,Refunded,Original Payment
+R00501,O01303,2025-10-19,Not as described,56501.8,Rejected,Original Payment
+R00502,O01629,2025-10-14,Size issue,78084.04,Rejected,UPI
+R00503,O01313,2025-08-30,Wrong item,40546.03,Pending,UPI
+R00504,O00254,2025-09-19,Not as described,88759.36,Approved,Original Payment
+R00505,O01172,2026-11-08,Not as described,72834.76,Rejected,Original Payment
+R00506,O00585,2024-07-29,Not as described,32147.54,Approved,Original Payment
+R00507,O01975,2025-03-08,Changed mind,8895.62,Rejected,Store Credit
+R00508,O00746,2025-11-25,Late delivery,69088.31,Refunded,Original Payment
+R00509,O01776,2025-05-17,Not as described,57210.73,Pending,Store Credit
+R00510,O01360,2026-10-08,Changed mind,63403.31,Approved,Original Payment
+R00511,O01128,2024-09-12,Size issue,84601.23,Pending,UPI
+R00512,O00380,2025-07-28,Changed mind,27685.39,Approved,Store Credit
+R00513,O01910,2026-03-19,Damaged,6879.17,Rejected,UPI
+R00514,O00846,2024-09-16,Changed mind,34757.76,Rejected,Original Payment
+R00515,O00683,2024-10-31,Late delivery,61314.57,Refunded,Store Credit
+R00516,O00101,2026-07-12,Late delivery,28942.28,Approved,Store Credit
+R00517,O00940,2024-07-18,Late delivery,13148.27,Pending,Store Credit
+R00518,O00645,2024-08-04,Damaged,31586.52,Approved,UPI
+R00519,O00277,2026-04-02,Late delivery,13537.33,Pending,Original Payment
+R00520,O01158,2026-07-08,Wrong item,13010.48,Rejected,Original Payment
+R00521,O01053,2024-06-05,Damaged,19937.21,Refunded,Store Credit
+R00522,O00418,2024-03-23,Changed mind,150968.33,Rejected,Original Payment
+R00523,O01216,2024-09-09,Size issue,41561.8,Pending,UPI
+R00524,O01965,2025-12-25,Changed mind,7793.86,Approved,UPI
+R00525,O00560,2025-02-15,Damaged,64879.18,Approved,Store Credit
+R00526,O01308,2025-04-05,Wrong item,21546.84,Approved,Original Payment
+R00527,O00255,2024-03-30,Not as described,121187.85,Approved,Store Credit
+R00528,O00215,2024-07-11,Size issue,11637.05,Pending,Original Payment
+R00529,O01479,2026-11-16,Not as described,51414.66,Rejected,Original Payment
+R00530,O00609,2026-03-12,Size issue,16856.52,Approved,Store Credit
+R00531,O01235,2024-10-04,Not as described,127479.23,Pending,UPI
+R00532,O01858,2024-02-15,Damaged,61614.07,Refunded,Original Payment
+R00533,O01040,2024-06-08,Damaged,14018.74,Approved,Original Payment
+R00534,O00139,2025-03-23,Not as described,88083.04,Approved,Original Payment
+R00535,O01596,2024-09-18,Damaged,26764.95,Rejected,UPI
+R00536,O00702,2024-08-03,Changed mind,21702.5,Pending,Original Payment
+R00537,O01409,2026-04-13,Not as described,154215.24,Approved,Store Credit
+R00538,O00636,2025-10-29,Not as described,9183.49,Refunded,UPI
+R00539,O01269,2024-11-15,Damaged,10478.96,Refunded,Original Payment
+R00540,O01590,2026-09-08,Changed mind,26657.54,Approved,Store Credit
+R00541,O01642,2024-01-27,Damaged,15044.84,Pending,Store Credit
+R00542,O01855,2026-01-15,Damaged,80830.19,Rejected,Original Payment
+R00543,O00879,2024-06-15,Size issue,3827.79,Rejected,UPI
+R00544,O00201,2026-02-01,Size issue,71102.26,Approved,UPI
+R00545,O00036,2026-07-29,Late delivery,22930.29,Rejected,Store Credit
+R00546,O00251,2025-12-12,Damaged,16035.86,Refunded,Store Credit
+R00547,O01211,2024-05-24,Not as described,54368.39,Refunded,UPI
+R00548,O00614,2024-07-12,Late delivery,51445.5,Refunded,Store Credit
+R00549,O01236,2024-06-16,Wrong item,31942.5,Refunded,UPI
+R00550,O00553,2025-08-06,Damaged,23153.51,Approved,Store Credit
+R00551,O01075,2025-03-28,Changed mind,15863.98,Pending,Original Payment
+R00552,O00667,2025-03-21,Size issue,32695.61,Pending,Original Payment
+R00553,O00256,2026-10-24,Late delivery,17188.83,Pending,Original Payment
+R00554,O01218,2026-07-14,Not as described,28073.93,Approved,UPI
+R00555,O00927,2025-11-30,Wrong item,34715.21,Pending,Store Credit
+R00556,O01690,2026-07-14,Damaged,15749.2,Pending,Original Payment
+R00557,O00945,2026-06-02,Not as described,50067.08,Rejected,Original Payment
+R00558,O00104,2024-06-26,Not as described,153714.51,Approved,UPI
+R00559,O00264,2026-02-11,Changed mind,90901.89,Refunded,Store Credit
+R00560,O00242,2025-03-30,Not as described,21752.6,Pending,Store Credit
+R00561,O01600,2024-02-06,Changed mind,74410.9,Approved,UPI
+R00562,O01406,2025-08-11,Damaged,17832.57,Pending,Store Credit
+R00563,O00601,2025-11-15,Changed mind,39803.95,Refunded,UPI
+R00564,O01737,2026-07-11,Size issue,56707.67,Pending,UPI
+R00565,O01762,2025-03-22,Late delivery,4577.89,Refunded,Store Credit
+R00566,O00976,2026-03-26,Size issue,62685.66,Pending,Store Credit
+R00567,O00099,2026-04-01,Damaged,51974.13,Refunded,UPI
+R00568,O01510,2025-06-24,Late delivery,40824.62,Refunded,Store Credit
+R00569,O01726,2025-05-22,Changed mind,14221.72,Refunded,Store Credit
+R00570,O01937,2024-03-07,Changed mind,67335.28,Approved,Original Payment
+R00571,O01971,2025-01-10,Size issue,113060.73,Refunded,UPI
+R00572,O00091,2026-08-25,Wrong item,44219.34,Approved,Original Payment
+R00573,O00987,2024-11-25,Size issue,60320.99,Approved,Store Credit
+R00574,O01070,2024-07-09,Not as described,35584.13,Approved,Store Credit
+R00575,O01524,2025-04-22,Late delivery,92388.24,Approved,UPI
+R00576,O00541,2024-03-03,Changed mind,22668.96,Pending,Store Credit
+R00577,O00451,2025-04-22,Changed mind,10289.21,Rejected,UPI
+R00578,O00062,2026-05-07,Changed mind,32203.83,Refunded,UPI
+R00579,O01623,2024-10-24,Changed mind,58015.98,Rejected,Original Payment
+R00580,O00243,2024-12-31,Wrong item,24394.41,Pending,UPI
+R00581,O00731,2025-08-21,Size issue,41045.24,Refunded,UPI
+R00582,O01019,2025-09-21,Damaged,57460.74,Approved,Original Payment
+R00583,O01661,2024-08-30,Damaged,25318.25,Rejected,Original Payment
+R00584,O01746,2025-07-01,Damaged,4625.68,Refunded,UPI
+R00585,O00640,2026-05-23,Size issue,72393.52,Refunded,Store Credit
+R00586,O00883,2025-02-18,Late delivery,19652.97,Approved,Original Payment
+R00587,O01557,2024-03-27,Damaged,57203.58,Pending,Store Credit
+R00588,O00869,2025-01-25,Changed mind,20163.37,Pending,Store Credit
+R00589,O01425,2024-06-14,Size issue,56171.14,Approved,Original Payment
+R00590,O00694,2024-05-04,Size issue,9600.04,Approved,Store Credit
+R00591,O01948,2026-07-04,Late delivery,37266.71,Refunded,Store Credit
+R00592,O00116,2026-02-19,Wrong item,100507.42,Refunded,Original Payment
+R00593,O01989,2024-12-12,Not as described,13805.86,Approved,Store Credit
+R00594,O01138,2026-06-29,Wrong item,21263.6,Pending,Store Credit
+R00595,O01528,2025-02-05,Damaged,49917.55,Rejected,UPI
+R00596,O01433,2024-08-02,Not as described,49729.05,Pending,UPI
+R00597,O00525,2024-08-09,Size issue,14799.54,Pending,Store Credit
+R00598,O01555,2026-07-23,Late delivery,13803.13,Approved,Store Credit
+R00599,O00992,2025-04-09,Wrong item,16091.3,Rejected,Store Credit
+R00600,O01816,2024-12-24,Changed mind,25556.15,Approved,Original Payment

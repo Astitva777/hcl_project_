@@ -1,0 +1,81 @@
+-- ============================================================================
+-- Power BI DAX Measures Library — Product Returns & Refund Analysis
+-- Table recommended: create a dedicated empty table named `_Measures`
+-- ============================================================================
+
+-- 1. Order Volume KPIs
+Total Orders =
+DISTINCTCOUNT(orders_cleaned[order_id])
+
+Delivered Orders =
+CALCULATE(
+    DISTINCTCOUNT(orders_cleaned[order_id]),
+    orders_cleaned[order_status] = "Delivered"
+)
+
+Total Order Value =
+SUM(orders_cleaned[total_amount])
+
+Ordered Quantity =
+SUM(orders_cleaned[quantity])
+
+-- 2. Return Volume KPIs
+Total Return Transactions =
+DISTINCTCOUNT(returns_cleaned[return_id])
+
+Total Returned Orders =
+DISTINCTCOUNT(returns_cleaned[order_id])
+
+-- 3. Return Rate KPIs (separately labeled to avoid confusion!)
+Overall Order Return Rate % =
+DIVIDE([Total Returned Orders], [Total Orders], 0)
+
+Delivered Order Return Rate % =
+DIVIDE([Total Returned Orders], [Delivered Orders], 0)
+
+-- Note: Format both rates above as Percentage (0.00%).
+-- Raw returns.csv has no return_quantity column, so Refund-to-Sales %
+-- measures financial impact instead of fabricating a returned quantity.
+Refund to Sales % =
+DIVIDE([Total Refund Amount], [Total Order Value], 0)
+
+-- 4. Refund Financial KPIs (Format as Currency: ₹ India)
+Total Refund Amount =
+SUM(returns_cleaned[refund_amount])
+
+Average Refund Amount =
+AVERAGE(returns_cleaned[refund_amount])
+
+Median Refund Amount =
+MEDIAN(returns_cleaned[refund_amount])
+
+Partial Refund Count =
+CALCULATE(
+    COUNTROWS(returns_cleaned),
+    returns_cleaned[is_partial_refund] = "Yes"
+)
+
+Partial Refund Share % =
+DIVIDE([Partial Refund Count], [Total Return Transactions], 0)
+
+-- 5. Time & Data Quality KPIs
+Avg Days to Return =
+AVERAGEX(
+    FILTER(master_orders_returns, NOT ISBLANK(master_orders_returns[days_to_return])),
+    master_orders_returns[days_to_return]
+)
+
+Total Logged DQ Issues =
+SUM(data_quality_for_powerbi[issue_count])
+
+True Orphan Returns =
+CALCULATE(
+    SUM(data_quality_for_powerbi[issue_count]),
+    data_quality_for_powerbi[issue_type] = "Orphan Return"
+)
+
+Parent Quarantined Returns =
+CALCULATE(
+    SUM(data_quality_for_powerbi[issue_count]),
+    data_quality_for_powerbi[issue_type] = "Orphan Return (Parent Quarantined)"
+)

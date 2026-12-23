@@ -1,0 +1,127 @@
+{
+  "raw_row_counts": {
+    "customers": 500,
+    "products": 100,
+    "orders": 2000,
+    "returns": 600
+  },
+  "cleaned_row_counts": {
+    "customers": 499,
+    "products": 99,
+    "orders": 1972,
+    "returns": 588
+  },
+  "quarantined_row_counts": {
+    "customers": 1,
+    "products": 1,
+    "orders": 28,
+    "returns": 12
+  },
+  "total_issues_logged": 63,
+  "total_orders": 1972,
+  "delivered_orders": 1619,
+  "total_returned_orders": 588,
+  "total_return_transactions": 588,
+  "overall_order_return_rate_pct": 29.82,
+  "delivered_return_rate_pct": 36.32,
+  "total_order_value": 125777860.85,
+  "total_refund_amount": 27957609.14,
+  "refund_to_sales_pct": 22.23,
+  "avg_refund_amount": 47546.95,
+  "median_refund_amount": 36351.24,
+  "avg_days_to_return": 16.34,
+  "true_orphan_returns": 2,
+  "parent_quarantined_returns": 7,
+  "partial_refunds_count": 588,
+  "partial_refunds_pct": 100.0,
+  "repeated_order_returns": 0,
+  "products_with_repeated_returns": 97,
+  "top_return_reason": "Not As Described",
+  "top_return_category": "Fashion",
+  "highest_refund_category": "Home",
+  "highest_return_product": "P0096",
+  "manual_validation_products": [
+    "P0013",
+    "P0009",
+    "P0019",
+    "P0080",
+    "P0095"
+  ],
+  "return_status_counts": {
+    "Approved": 162,
+    "Rejected": 148,
+    "Pending": 141,
+    "Refunded": 136,
+    "Unknown": 1
+  },
+  "refund_method_counts": {
+    "Store Credit": 207,
+    "Original Payment": 191,
+    "UPI": 190
+  },
+  "city_return_summary": [
+    {
+      "city": "Pune",
+      "total_orders": 256,
+      "returned_orders": 82,
+      "total_refund": 4852652.4399999995,
+      "return_rate_pct": 32.03
+    },
+    {
+      "city": "Jaipur",
+      "total_orders": 295,
+      "returned_orders": 94,
+      "total_refund": 4215847.93,
+      "return_rate_pct": 31.86
+    },
+    {
+      "city": "Kolkata",
+      "total_orders": 258,
+      "returned_orders": 84,
+      "total_refund": 3895070.39,
+      "return_rate_pct": 32.56
+    },
+    {
+      "city": "Hyderabad",
+      "total_orders": 242,
+      "returned_orders": 68,
+      "total_refund": 3326454.81,
+      "return_rate_pct": 28.1
+    },
+    {
+      "city": "Chennai",
+      "total_orders": 241,
+      "returned_orders": 64,
+      "total_refund": 2930442.95,
+      "return_rate_pct": 26.56
+    },
+    {
+      "city": "Bengaluru",
+      "total_orders": 213,
+      "returned_orders": 64,
+      "total_refund": 2908599.94,
+      "return_rate_pct": 30.05
+    },
+    {
+      "city": "Delhi",
+      "total_orders": 220,
+      "returned_orders": 67,
+      "total_refund": 2881330.54,
+      "return_rate_pct": 30.45
+    },
+    {
+      "city": "Mumbai",
+      "total_orders": 228,
+      "returned_orders": 59,
+      "total_refund": 2748763.55,
+      "return_rate_pct": 25.88
+    },
+    {
+      "city": "Unknown",
+      "total_orders": 19,
+      "returned_orders": 6,
+      "total_refund": 198446.59,
+      "return_rate_pct": 31.58
+    }
+  ]
+}

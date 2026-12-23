@@ -1,0 +1,52 @@
+{
+  "name": "Returns & Refunds Executive Theme",
+  "dataColors": [
+    "#1D6FA5",
+    "#0D9488",
+    "#0F2744",
+    "#DC2626",
+    "#D97706",
+    "#64748B",
+    "#3B82F6",
+    "#14B8A6"
+  ],
+  "background": "#EEF2F6",
+  "foreground": "#0F2744",
+  "tableAccent": "#1D6FA5",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#0F2744"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Bold",
+      "fontSize": 22,
+      "color": "#0F2744"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#475569"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#CBD5E1" } },
+            "radius": 6
+          }
+        ]
+      }
+    }
+  }
+}

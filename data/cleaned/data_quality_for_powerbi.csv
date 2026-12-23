@@ -1,0 +1,25 @@
+table_name,issue_type,severity,issue_count
+orders,Orphan Foreign Key,High,23
+returns,Orphan Return (Parent Quarantined),High,7
+customers,Missing Value,Medium,4
+orders,Invalid Value,High,3
+returns,Inconsistent Text Casing,Low,3
+customers,Inconsistent Text Casing,Low,2
+orders,Inconsistent Text Casing,Low,2
+products,Inconsistent Text Casing,Low,2
+returns,Orphan Return,Critical,2
+customers,Duplicate Primary Key,High,1
+customers,Invalid Format,Low,1
+customers,Invalid Value,Medium,1
+orders,Duplicate Primary Key,High,1
+orders,Malformed Date,High,1
+orders,Missing Foreign Key,High,1
+products,Duplicate Primary Key,High,1
+products,Invalid Value,High,1
+products,Invalid Value,Medium,1
+products,Missing Value,High,1
+returns,Date Anomaly (Return Before Order),High,1
+returns,Duplicate Primary Key,High,1
+returns,Invalid Value,High,1
+returns,Invalid Value,Medium,1
+returns,Missing Value,Medium,1

@@ -1,0 +1,7 @@
+category,unique_products,total_orders,delivered_orders,ordered_quantity,returned_orders,total_order_value,total_refund_amount,order_return_rate_pct,delivered_return_rate_pct,refund_to_sales_pct,avg_refund_per_return
+Fashion,18,339,284,869,111,23204358.19,5710316.48,32.74,39.08,24.61,51444.29
+Books,18,349,279,885,114,20470354.14,5110743.39,32.66,40.86,24.97,44831.08
+Sports,14,274,225,667,85,17600374.24,4133880.47,31.02,37.78,23.49,48633.89
+Beauty,13,243,205,594,75,11782855.98,2672215.76,30.86,36.59,22.68,35629.54
+Home,18,382,314,968,103,30629515.08,6158374.39,26.96,32.8,20.11,59790.04
+Electronics,18,385,312,989,100,22090403.22,4172078.65,25.97,32.05,18.89,41720.79

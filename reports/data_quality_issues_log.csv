@@ -1,0 +1,64 @@
+table_name,raw_row_number,record_id,column_name,issue_type,raw_value,action_taken,cleaned_value,severity
+customers,57,C0055,customer_id,Duplicate Primary Key,C0055,Quarantined (kept first occurrence),REMOVED,High
+customers,19,C0018,city,Missing Value,,Imputed with 'Unknown',Unknown,Medium
+customers,41,C0040,city,Inconsistent Text Casing,delhi,Standardized to Title Case,Delhi,Low
+customers,42,C0041,city,Inconsistent Text Casing,DELHI,Standardized to Title Case,Delhi,Low
+customers,85,C0084,city,Missing Value,,Imputed with 'Unknown',Unknown,Medium
+customers,213,C0212,city,Missing Value,,Imputed with 'Unknown',Unknown,Medium
+customers,379,C0378,city,Missing Value,,Imputed with 'Unknown',Unknown,Medium
+customers,26,C0025,age,Invalid Value,-5,Imputed with median valid age (45),45,Medium
+customers,63,C0062,email,Invalid Format,not-an-email,Cleared invalid email to NULL,,Low
+products,47,P0045,product_id,Duplicate Primary Key,P0045,Quarantined (kept first occurrence),REMOVED,High
+products,33,P0032,category,Inconsistent Text Casing,electronics,Standardized to Title Case,Electronics,Low
+products,34,P0033,category,Inconsistent Text Casing,ELECTRONICS,Standardized to Title Case,Electronics,Low
+products,10,P0009,price,Missing Value,,Recovered exact unit_price from orders (3936.05),3936.05,High
+products,15,P0014,price,Invalid Value,-999,Recovered exact unit_price from orders (3547.22),3547.22,High
+products,23,P0022,stock_quantity,Invalid Value,-10,Clamped negative/missing stock to 0,0,Medium
+orders,72,O00070,order_id,Duplicate Primary Key,O00070,Quarantined (kept first occurrence),REMOVED,High
+orders,14,O00013,customer_id,Missing Foreign Key,,Quarantined,REMOVED,High
+orders,30,O00029,quantity,Invalid Value,-2,Quarantined,REMOVED,High
+orders,30,O00029,total_amount,Invalid Value,-100.0,Quarantined,REMOVED,High
+orders,51,O00050,order_status,Inconsistent Text Casing,delivered,Standardized to 'Delivered',Delivered,Low
+orders,52,O00051,order_status,Inconsistent Text Casing,DELIVERED,Standardized to 'Delivered',Delivered,Low
+orders,93,O00092,order_date,Malformed Date,31/31/2025,Quarantined,REMOVED,High
+orders,103,O00102,customer_id,Orphan Foreign Key,C9999,Quarantined,REMOVED,High
+orders,113,O00112,product_id,Orphan Foreign Key,P9999,Quarantined,REMOVED,High
+orders,132,O00131,unit_price,Invalid Value,-50.0,Quarantined,REMOVED,High
+orders,242,O00241,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,244,O00243,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,260,O00259,customer_id,Orphan Foreign Key,C0056,Quarantined,REMOVED,High
+orders,345,O00344,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,390,O00389,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,484,O00483,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,499,O00498,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,578,O00577,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,677,O00676,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,732,O00731,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,760,O00759,customer_id,Orphan Foreign Key,C0056,Quarantined,REMOVED,High
+orders,1066,O01065,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1367,O01366,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1383,O01382,customer_id,Orphan Foreign Key,C0056,Quarantined,REMOVED,High
+orders,1446,O01445,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1558,O01557,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1583,O01582,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1657,O01656,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1692,O01691,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1780,O01779,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+orders,1837,O01836,product_id,Orphan Foreign Key,P0046,Quarantined,REMOVED,High
+returns,41,R00039,return_id,Duplicate Primary Key,R00039,Quarantined (kept first occurrence),REMOVED,High
+returns,11,R00010,return_reason,Missing Value,,Imputed with 'Unknown',Unknown,Medium
+returns,14,R00013,order_id,Orphan Return (Parent Quarantined),O01836,Quarantined (parent order failed validation),REMOVED,High
+returns,21,R00020,refund_amount,Invalid Value,-250.0,Quarantined,REMOVED,High
+returns,31,R00030,return_reason,Inconsistent Text Casing,damaged,Standardized to 'Damaged',Damaged,Low
+returns,32,R00031,return_reason,Inconsistent Text Casing,DAMAGED,Standardized to 'Damaged',Damaged,Low
+returns,51,R00050,return_date,Date Anomaly (Return Before Order),2020-01-01 < 2025-10-29,Quarantined,REMOVED,High
+returns,61,R00060,order_id,Orphan Return,O99999,Quarantined (no matching order in raw data),REMOVED,Critical
+returns,71,R00070,return_status,Invalid Value,unknown,Standardized invalid status to 'Unknown' (preserved transaction),Unknown,Medium
+returns,81,R00080,refund_method,Inconsistent Text Casing,upi,Standardized to 'UPI',UPI,Low
+returns,86,R00085,order_id,Orphan Return (Parent Quarantined),O01445,Quarantined (parent order failed validation),REMOVED,High
+returns,287,R00286,order_id,Orphan Return,O00071,Quarantined (no matching order in raw data),REMOVED,Critical
+returns,344,R00343,order_id,Orphan Return (Parent Quarantined),O00259,Quarantined (parent order failed validation),REMOVED,High
+returns,428,R00427,order_id,Orphan Return (Parent Quarantined),O00483,Quarantined (parent order failed validation),REMOVED,High
+returns,581,R00580,order_id,Orphan Return (Parent Quarantined),O00243,Quarantined (parent order failed validation),REMOVED,High
+returns,582,R00581,order_id,Orphan Return (Parent Quarantined),O00731,Quarantined (parent order failed validation),REMOVED,High
+returns,588,R00587,order_id,Orphan Return (Parent Quarantined),O01557,Quarantined (parent order failed validation),REMOVED,High

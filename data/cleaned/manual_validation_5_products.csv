@@ -1,0 +1,6 @@
+product_id,product_name,category,total_orders,delivered_orders,ordered_quantity,returned_orders,total_order_value,total_refund_amount,order_return_rate_pct,delivered_return_rate_pct,refund_to_sales_pct,avg_refund_per_return,manual_check_formula
+P0013,Sports Product 013,Sports,23,19,52,12,2033633.68,716606.5,52.17,63.16,35.24,59717.21,(12 / 23) * 100 = 52.17%
+P0009,Electronics Product 009,Electronics,19,17,52,9,204674.6,69266.29,47.37,52.94,33.84,7696.25,(9 / 19) * 100 = 47.37%
+P0019,Books Product 019,Books,30,27,65,14,458654.3,147545.78,46.67,51.85,32.17,10538.98,(14 / 30) * 100 = 46.67%
+P0080,Fashion Product 080,Fashion,20,16,50,9,2035510.0,888797.4,45.0,56.25,43.66,98755.27,(9 / 20) * 100 = 45.00%
+P0095,Home Product 095,Home,20,17,59,2,227791.92,15402.93,10.0,11.76,6.76,7701.46,(2 / 20) * 100 = 10.00%

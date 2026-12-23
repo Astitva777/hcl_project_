@@ -1,0 +1,5 @@
+table_name,raw_rows,cleaned_rows,quarantined_rows,retention_rate_pct,raw_missing_cells,cleaned_blank_or_null_cells,raw_duplicate_pks,cleaned_duplicate_pks,total_issues_logged,critical_or_high_issues
+customers,500,499,1,99.8,4,1,1,0,9,1
+products,100,99,1,99.0,1,0,1,0,6,3
+orders,2000,1972,28,98.6,1,0,1,0,31,29
+returns,600,588,12,98.0,1,0,1,0,17,12

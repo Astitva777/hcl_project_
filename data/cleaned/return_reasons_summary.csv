@@ -1,0 +1,8 @@
+return_reason,return_count,total_refund_amount,avg_refund_amount,pct_of_returns,rank
+Not As Described,108,5184768.46,48007.12,18.37,1
+Late Delivery,106,4791991.18,45207.46,18.03,2
+Size Issue,102,5579256.5,54698.59,17.35,3
+Damaged,95,4279900.02,45051.58,16.16,4
+Wrong Item,89,4328195.39,48631.41,15.14,5
+Changed Mind,87,3790352.75,43567.27,14.8,6
+Unknown,1,3144.84,3144.84,0.17,7
